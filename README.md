@@ -3,23 +3,28 @@
 ![Cisco](https://img.shields.io/badge/Cisco-2911_ISR-blue)
 ![VPN](https://img.shields.io/badge/VPN-IPsec-green)
 ![WAN](https://img.shields.io/badge/WAN-VSAT-orange)
-![Project](https://img.shields.io/badge/Original_Project-2018--2020-blue)
+![Project](https://img.shields.io/badge/Original_Project-2012--2016-blue)
 ![Documentation](https://img.shields.io/badge/Documentation-2026-green)
 ![Validation](https://img.shields.io/badge/Lab_Validation-Pending-yellow)
 
 ## 1. Project Overview
 
 This repository documents an enterprise Wide Area Network
-(WAN) and secure Virtual Private Network (VPN) project
-undertaken for the Federal Ministry of Agriculture, Nigeria,
-through Heritage Worldwide Synergy Ltd between 2018 and 2020.
+(WAN) and secure Virtual Private Network (VPN) infrastructure
+project undertaken for the Federal Ministry of Agriculture,
+Nigeria, through Heritage Worldwide Synergy Ltd between
+2012 and 2016.
 
 The project involved connecting six geographically distributed
 locations using Cisco 2911 Integrated Services Routers,
 VSAT connectivity and site-to-site IPsec VPN technology.
 
-This repository contains reconstructed technical reference
-configurations based on the original commercial project.
+The infrastructure was designed to facilitate secure
+communication between headquarters and regional offices.
+
+This repository presents reconstructed technical reference
+configurations based on the original commercial engineering
+project.
 
 ## 2. Project Information
 
@@ -28,7 +33,7 @@ configurations based on the original commercial project.
 | Client | Federal Ministry of Agriculture, Nigeria |
 | Implementation Company | Heritage Worldwide Synergy Ltd |
 | Engineering Role | Lead Network Engineer |
-| Original Project Period | 2018-2020 |
+| Original Project Period | 2012-2016 |
 | Portfolio Documentation | 2026 |
 | Headquarters | Abuja |
 | Total Locations | 6 |
@@ -44,7 +49,7 @@ configurations based on the original commercial project.
 - Protect inter-office traffic using IPsec encryption.
 - Enable communication between headquarters and regional offices.
 - Support access to centralised organisational resources.
-- Provide a maintainable network infrastructure.
+- Provide a maintainable enterprise network infrastructure.
 
 ## 4. Reference Network Architecture
 
@@ -77,8 +82,10 @@ flowchart TD
 ```
 
 The diagram represents a reconstructed hub-and-spoke
-architecture. The original regional office names and
-historical topology details have not been confirmed.
+architecture.
+
+The original regional office names and detailed historical
+topology have not been confirmed.
 
 ## 5. Reference IP Addressing Scheme
 
@@ -160,20 +167,24 @@ within a single configuration reference file.
 
 [Complete Network Configuration](complete-network-configuration.cfg)
 
-The file includes:
+The consolidated configuration will include:
 
-- Abuja headquarters router configuration.
-- Five regional router configurations.
-- IPsec VPN configuration.
+- Abuja headquarters Cisco 2911 router configuration.
+- Five regional Cisco 2911 router configurations.
+- Six standardised LAN switch configurations.
 - WAN and LAN interface configuration.
 - Static and default routing.
-- Standardised LAN switch configuration.
+- Site-to-site IPsec VPN configuration.
+- IKE security policies.
+- IPsec transform sets.
+- Crypto maps and VPN traffic selectors.
 - VLAN and port security configuration.
 - SSH and management access controls.
-- MTU and MSS configuration.
-- Verification commands.
+- MTU and MSS optimisation.
+- Verification and troubleshooting commands.
 
 Each device configuration must be applied separately.
+
 The entire consolidated file must not be applied to
 a single device.
 
@@ -181,7 +192,7 @@ a single device.
 
 [Technical Documentation](technical-documentation.md)
 
-The consolidated technical documentation covers:
+The consolidated technical documentation will cover:
 
 - VSAT infrastructure architecture.
 - Satellite connectivity principles.
@@ -209,7 +220,8 @@ technologies should be evaluated:
 - High-availability network architecture.
 
 These are modern recommendations and are not claims
-of technologies deployed during the original project.
+of technologies deployed during the original
+2012-2016 project.
 
 ## 11. Repository Structure
 
@@ -221,6 +233,9 @@ fma-cisco-vsat-vpn-infrastructure/
 |-- complete-network-configuration.cfg
 |-- technical-documentation.md
 ```
+
+All device configurations are consolidated into one file
+to simplify documentation, maintenance and review.
 
 ## 12. Portfolio Development Status
 
@@ -236,7 +251,7 @@ fma-cisco-vsat-vpn-infrastructure/
 ## 13. Documentation Disclaimer
 
 The original commercial engineering project was undertaken
-between 2018 and 2020.
+between 2012 and 2016.
 
 This GitHub repository was created in 2026 to document
 the engineering experience through reconstructed technical
